@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Vector database
+qdrant_db/
+*.sqlite3
+
+# Uploaded documents and datasets
+data/*.pdf
+
+# IDE and OS
+.vscode/
+.DS_Store
+Thumbs.db
